@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "name": {
+      "en": "Silk Touch Scarf - Midnight Blue",
+      "tr": "İpek Dokulu Eşarp - Gece Mavisi"
+    },
+    "description": {
+      "en": "Luxurious silk touch scarf in a deep midnight blue shade. Perfect for evening wear.",
+      "tr": "Derin gece mavisi tonunda lüks ipek dokulu eşarp. Gece kullanımı için mükemmel."
+    },
+    "price": 29.99,
+    "category": "Scarf",
+    "stock": 50,
+    "images": [
+      "/images/scarf-blue-1.jpg"
+    ],
+    "slug": "silk-touch-scarf-midnight-blue",
+    "colors": [
+      "Blue"
+    ],
+    "material": "Silk Blend"
+  },
+  {
+    "id": "2",
+    "name": {
+      "en": "Cashmere Shawl - Beige",
+      "tr": "Kaşmir Şal - Bej"
+    },
+    "description": {
+      "en": "Soft and warm cashmere shawl in a neutral beige tone. Ideal for colder days.",
+      "tr": "Nötr bej tonunda yumuşak ve sıcak kaşmir şal. Soğuk günler için ideal."
+    },
+    "price": 89.99,
+    "category": "Shawl",
+    "stock": 20,
+    "images": [
+      "/images/shawl-beige-1.jpg"
+    ],
+    "slug": "cashmere-shawl-beige",
+    "colors": [
+      "Beige"
+    ],
+    "material": "Cashmere"
+  },
+  {
+    "id": "3",
+    "name": {
+      "en": "Floral Print Scarf - Spring Edition",
+      "tr": "Çiçek Desenli Eşarp - Bahar Serisi"
+    },
+    "description": {
+      "en": "Vibrant floral print scarf to brighten up your outfit.",
+      "tr": "Kıyafetinizi canlandıracak canlı çiçek desenli eşarp."
+    },
+    "price": 24.99,
+    "category": "Scarf",
+    "stock": 35,
+    "images": [
+      "/images/scarf-floral-1.jpg"
+    ],
+    "slug": "floral-print-scarf-spring",
+    "colors": [
+      "Multi"
+    ],
+    "material": "Polyester"
+  }
+]

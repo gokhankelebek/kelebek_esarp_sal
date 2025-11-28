@@ -1,0 +1,33 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id          String   @id @default(uuid())
+
+  nameEn      String
+  nameTr      String
+  descriptionEn String
+  descriptionTr String
+  
+  price       Float
+  category    String
+  stock       Int
+  
+  // For arrays in SQLite, we can't use String[].
+  // We can use a separate table or a delimited string.
+  // Or Json. Json is fine for arrays.
+  images      String // JSON stringified array
+  
+  slug        String   @unique
+  colors      String?  // JSON stringified array
+  material    String?
+  
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}

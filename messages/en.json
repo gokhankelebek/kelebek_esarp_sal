@@ -1,0 +1,38 @@
+{
+    "Navbar": {
+        "home": "Home",
+        "shopAll": "Shop All",
+        "scarves": "Scarves",
+        "shawls": "Shawls",
+        "search": "Search",
+        "cart": "Cart"
+    },
+    "Hero": {
+        "title": "Elegance in Every Fold",
+        "subtitle": "Discover our premium collection of silk scarves and cashmere shawls. Designed for the modern woman who values style and comfort.",
+        "cta": "Shop Collection"
+    },
+    "Featured": {
+        "title": "Curated Categories",
+        "subtitle": "Explore our finest selections",
+        "viewCollection": "View Collection"
+    },
+    "Common": {
+        "addToCart": "Add to Cart",
+        "price": "Price",
+        "stock": "Stock",
+        "colors": "Colors",
+        "material": "Material",
+        "description": "Description",
+        "backToShop": "Back to Shop"
+    },
+    "Footer": {
+        "about": "About Us",
+        "contact": "Contact",
+        "shipping": "Shipping & Returns",
+        "newsletter": "Newsletter",
+        "subscribe": "Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.",
+        "join": "Join",
+        "rights": "All rights reserved."
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "Navbar": {
+        "home": "Anasayfa",
+        "shopAll": "Tüm Ürünler",
+        "scarves": "Eşarplar",
+        "shawls": "Şallar",
+        "search": "Ara",
+        "cart": "Sepet"
+    },
+    "Hero": {
+        "title": "Her Kıvrımda Zarafet",
+        "subtitle": "İpek eşarp ve kaşmir şal koleksiyonumuzu keşfedin. Stil ve konfora önem veren modern kadınlar için tasarlandı.",
+        "cta": "Koleksiyonu Keşfet"
+    },
+    "Featured": {
+        "title": "Özel Kategoriler",
+        "subtitle": "En seçkin ürünlerimizi inceleyin",
+        "viewCollection": "Koleksiyonu Gör"
+    },
+    "Common": {
+        "addToCart": "Sepete Ekle",
+        "price": "Fiyat",
+        "stock": "Stok",
+        "colors": "Renkler",
+        "material": "Materyal",
+        "description": "Açıklama",
+        "backToShop": "Mağazaya Dön"
+    },
+    "Footer": {
+        "about": "Hakkımızda",
+        "contact": "İletişim",
+        "shipping": "Kargo ve İade",
+        "newsletter": "Bülten",
+        "subscribe": "Özel teklifler ve indirimlerden haberdar olmak için abone olun.",
+        "join": "Katıl",
+        "rights": "Tüm hakları saklıdır."
+    }
+}
